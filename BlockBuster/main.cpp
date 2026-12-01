@@ -518,6 +518,10 @@ void loseLife()
 		clearSave();
 		gameState = GAME_OVER;
 	}
+    else
+    {
+        resetBallOnPaddle();
+    }
 }
 bool allBricksBroken()
 {
